@@ -1,2 +1,10 @@
-# cloud-campus-ideas
-A shared cloud space for university course materials
+# Cloud Campus Ideas Repository
+
+## Problem
+Students often struggle to find course materials because they are spread across WhatsApp groups, emails, and personal drives. This causes confusion and wasted time.
+
+## Proposed Idea
+- A single shared cloud space for each course
+- Instructors upload lecture slides, assignments, and notes in one place
+- Files are organized by course and week
+- Students can access materials anytime from any device
