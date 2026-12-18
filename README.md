@@ -12,6 +12,7 @@ Students often struggle to find course materials because they are spread across 
 - University students
 - Course instructors
 - Teaching assistants
+-  Admins
 
 ## Benefits
 - Saves time finding materials
