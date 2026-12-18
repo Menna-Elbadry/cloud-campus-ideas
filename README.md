@@ -8,3 +8,13 @@ Students often struggle to find course materials because they are spread across 
 - Instructors upload lecture slides, assignments, and notes in one place
 - Files are organized by course and week
 - Students can access materials anytime from any device
+## Target Users
+- University students
+- Course instructors
+- Teaching assistants
+-  Admins
+
+## Benefits
+- Saves time finding materials
+- Reduces confusion and lost files
+- Accessible from anywhere
